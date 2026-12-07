@@ -58,7 +58,7 @@ Ensure both Apache and MySQL components are installed.
 Clone the repository to your computer:
 
 ```bash
-git clone https://github.com/<your-username>/coop-work-term-management-system.git
+git clone https://github.com/areeb-akhtar/coop_management_project.git
 ```
 
 (Alternatively, click Code > Download ZIP on GitHub and extract the archive.)
@@ -117,6 +117,3 @@ Open your browser and go to:
 - **404 Not Found in browser:** Confirm that index.php, db_connect.php, action.php, and style.css are placed directly inside `C:\xampp\htdocs\coop_app\` (not nested inside an extra subfolder).
 - **Port conflicts in XAMPP:** If Apache fails to start due to port 80 being in use, change Apache's listening port in XAMPP (Config > httpd.conf) or close conflicting services.
 
-## Author
-
-Syed Areeb Akhtar — Computing Systems Engineering Technology (Co-op), College of the North Atlantic
